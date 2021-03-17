@@ -27,3 +27,6 @@ AddressBookApplication: Main address book application that prints out data to te
 Menu: Holdover class from Project 1 that prompts user for user info in the terminal
 
 # Scrum Board
+![Scrum Board 1](http://csweb01.csueastbay.edu/~bc9762/assets/images/ScrumBoard.png)
+![Scrum Board 2](http://csweb01.csueastbay.edu/~bc9762/assets/images/ScrumBoard%202.png)
+![Scrum Board 3](http://csweb01.csueastbay.edu/~bc9762/assets/images/ScrumBoard%203.png)
