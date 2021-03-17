@@ -1,8 +1,8 @@
 Group 4:
 
-Alberto Romero
-Brian Siu
-Ghazi Noseir
+Alberto Romero | 
+Brian Siu | 
+Ghazi Noseir | 
 Tey Jon Sornet
 
 [Description](https://github.com/CS401Group4/project2/wiki/Description)
