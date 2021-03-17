@@ -20,7 +20,7 @@ ContactScrollPane: GUI class that displays all the address entries from the data
 
 FindEntryPanel: GUI class that displays the search result for finding an entry by last name
 
-AddressBook: Instance of a collection of AddressEntry objects. We are using a Vector class to store the AddressEntries since we require a dynamic size array and Vectors work well with JScrollPanes.
+AddressBook: Instance of a collection of AddressEntry objects. We are using a Vector class to store the AddressEntries since we require a dynamic size array and Vectors work well with JScrollPanes.  
 
 AddressBookApplication: Main address book application that prints out data to terminal
 
